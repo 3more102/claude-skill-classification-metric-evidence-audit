@@ -1,0 +1,20 @@
+test_change_after_open (test_audit.AuditTests.test_change_after_open) ... ok
+test_change_during_read (test_audit.AuditTests.test_change_during_read) ... ok
+test_examples (test_audit.AuditTests.test_examples) ... ok
+test_f1_from_exact_counts (test_audit.AuditTests.test_f1_from_exact_counts) ... ok
+test_file_types (test_audit.AuditTests.test_file_types) ... ok
+test_invalid_raw (test_audit.AuditTests.test_invalid_raw) ... ok
+test_invalid_schema (test_audit.AuditTests.test_invalid_schema) ... ok
+test_missing_required (test_audit.AuditTests.test_missing_required) ... ok
+test_missing_vs_null (test_audit.AuditTests.test_missing_vs_null) ... ok
+test_read_length_guard (test_audit.AuditTests.test_read_length_guard) ... ok
+test_replacement_during_read (test_audit.AuditTests.test_replacement_during_read) ... ok
+test_rounding_lattice (test_audit.AuditTests.test_rounding_lattice) ... ok
+test_seeded_oracle (test_audit.AuditTests.test_seeded_oracle) ... ok
+test_unrequested_aggregates_absent (test_audit.AuditTests.test_unrequested_aggregates_absent) ... ok
+test_zero_denominator (test_audit.AuditTests.test_zero_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests
+
+OK

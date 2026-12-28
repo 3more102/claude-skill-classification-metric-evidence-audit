@@ -1,0 +1,11 @@
+{
+  "cases": 240,
+  "oracle": "independent per-label list scans, exact rational metrics and Decimal rounding, full report field equality",
+  "repeat_runs": 240,
+  "sha256_concat_stdout": "7ffa5ead79b95edbf58739ebe283dfed88bf448b588f0106ba11edb97df25287",
+  "status_counts": {
+    "FAIL": 160,
+    "PASS": 40,
+    "REVIEW": 40
+  }
+}

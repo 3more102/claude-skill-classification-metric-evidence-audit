@@ -1,0 +1,76 @@
+{
+  "labels": [
+    "red",
+    "blue",
+    "green"
+  ],
+  "pairs": [
+    {
+      "truth": "red",
+      "prediction": "red"
+    },
+    {
+      "truth": "red",
+      "prediction": "blue"
+    },
+    {
+      "truth": "blue",
+      "prediction": "blue"
+    },
+    {
+      "truth": "blue",
+      "prediction": "blue"
+    }
+  ],
+  "precision": 3,
+  "rounding": "half_even",
+  "zero_denominator": "undefined",
+  "averages": [
+    "micro",
+    "macro"
+  ],
+  "claims": [
+    {
+      "label": "red",
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "tn": 2,
+      "precision": "1.000",
+      "recall": "0.500",
+      "f1": "0.700"
+    },
+    {
+      "label": "blue",
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "tn": 1,
+      "precision": "0.667",
+      "recall": "1.000",
+      "f1": "0.800"
+    },
+    {
+      "label": "green",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 4,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  ],
+  "aggregate_claims": {
+    "micro": {
+      "precision": "0.750",
+      "recall": "0.750",
+      "f1": "0.750"
+    },
+    "macro": {
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  }
+}
